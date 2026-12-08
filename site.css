@@ -1,0 +1,7 @@
+/* Filtri pagina Lavori */
+.lv-f{min-height:44px;padding:0 18px;border-radius:999px;font:inherit;font-size:15px;font-weight:700;cursor:pointer;transition:all .3s;background:linear-gradient(180deg,#FFFFFF,#F4F4F4);color:#141414;border:1.5px solid rgba(20,20,20,0.15);box-shadow:0 2px 4px rgba(0,0,0,0.06),0 8px 16px rgba(0,0,0,0.08)}
+.lv-f[aria-pressed="true"]{background:#141414;color:#FFFFFF;border-color:#141414;box-shadow:0 0 22px rgba(47,140,255,0.45)}
+.lv-item[hidden]{display:none !important}
+#contact-form button[disabled]{opacity:.6;cursor:wait}
+
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}

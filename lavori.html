@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lavori realizzati — Pisetta Engineering</title>
+<meta name="description" content="Lavori realizzati da Pisetta Engineering: residenze, ville, condomini e opere tra Italia e Svizzera.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>@font-face{font-family:"Didact Gothic";src:url("fonts/DidactGothic-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}</style>
+<style>
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.mb-bar{display:none}
+@media (max-width: 900px){
+.mb-bar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:10px;padding:8px;border-radius:999px;background:rgba(255,255,255,0.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(20,20,20,0.12);box-shadow:0 10px 30px rgba(0,0,0,0.18)}
+.mb-bar a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:999px;font-size:15px;font-weight:700;text-decoration:none}
+.mb-bar .mb-c{background:#141414;color:#FFFFFF !important}
+.mb-bar .mb-t{background:#FFFFFF;color:#141414 !important;border:1px solid rgba(20,20,20,0.25)}
+body{padding-bottom:84px}
+}
+body{margin:0;background:#F2F2F2}
+a{color:#2A2A2A}a:hover{color:#2F8CFF}
+@keyframes pg-up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes pg-zoom{from{transform:scale(1.04)}to{transform:scale(1.14)}}
+@keyframes pg-bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pg-gold{0%,100%{box-shadow:0 0 0 rgba(255,194,58,0);border-color:rgba(20,20,20,0.12)}50%{box-shadow:0 0 26px rgba(255,194,58,0.7);border-color:#FFC23A}}
+@keyframes pg-dot{0%,100%{box-shadow:0 0 0 0 rgba(47,140,255,0.6)}50%{box-shadow:0 0 0 10px rgba(47,140,255,0)}}
+div:has(> header)::before{content:"";position:fixed;left:50%;top:50%;width:min(72vw,820px);height:min(72vw,820px);transform:translate(-50%,-50%);background:url(img/c8ea575022.svg) center/contain no-repeat;filter:invert(1);opacity:0.06;pointer-events:none;z-index:0}
+.pg-hero h1,.pg-hero p,.pg-hero .pg-pills{animation:pg-up 1s cubic-bezier(.2,.7,.2,1) both}
+.pg-hero p{animation-delay:.2s}.pg-hero .pg-pills{animation-delay:.35s}
+.pg-bg{animation:pg-zoom 24s ease-in-out infinite alternate}
+.pg-3d{position:relative;background:linear-gradient(180deg,rgba(255,255,255,0.96) 0%,rgba(248,248,248,0.9) 100%);border:1px solid rgba(20,20,20,0.10);box-shadow:inset 0 1px 0 rgba(255,255,255,1),inset 0 -1px 0 rgba(0,0,0,0.05),0 2px 4px rgba(0,0,0,0.06),0 14px 28px rgba(0,0,0,0.10),0 34px 60px -10px rgba(0,0,0,0.12);transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,border-color .3s;transform-style:preserve-3d}
+.pg-3d:hover{transform:perspective(900px) rotateX(5deg) rotateY(-5deg) translateY(-10px);border-color:#9A9A9A;box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 4px 8px rgba(0,0,0,0.08),0 24px 44px rgba(0,0,0,0.14),0 0 30px rgba(20,20,20,0.16)}
+.pg-wide:hover{transform:perspective(1600px) rotateX(2deg) translateY(-6px)}
+.pg-media{position:relative;overflow:hidden;aspect-ratio:4/3;background:#EEEEEE}
+.pg-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.pg-3d:hover .pg-media img{transform:scale(1.06)}
+.pg-media::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,0.28) 0%,rgba(255,255,255,0) 28%,rgba(0,0,0,0) 65%,rgba(0,0,0,0.22) 100%)}
+.pg-pill{display:inline-block;padding:10px 18px;border:1px solid rgba(20,20,20,0.12);border-radius:999px;font-size:14px;background:linear-gradient(180deg,#FFFFFF,#F4F4F4);box-shadow:inset 0 1px 0 #FFFFFF,0 2px 4px rgba(0,0,0,0.06),0 8px 16px rgba(0,0,0,0.08)}
+.pg-sec{position:relative;z-index:1}
+.pg-sec+.pg-sec::before{content:"";display:block;width:min(640px,70%);height:1px;margin:0 auto 0;background:linear-gradient(90deg,rgba(20,20,20,0),rgba(20,20,20,0.35),rgba(20,20,20,0))}
+.pg-kpi{animation:pg-gold 6s ease-in-out infinite}
+.pg-kpi:nth-child(2){animation-delay:2s}.pg-kpi:nth-child(3){animation-delay:4s}
+.pg-bar{transform-origin:left;animation:pg-bar 2.4s cubic-bezier(.2,.7,.2,1) both}
+.pg-step-dot{animation:pg-dot 2.4s ease-out infinite}
+.pg-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;text-decoration:none;font-size:15px;transition:transform .3s,background-color .3s,box-shadow .3s}
+.pg-btn-dark{background:#141414 linear-gradient(180deg,rgba(255,255,255,0.22) 0%,rgba(255,255,255,0) 55%);color:#FFFFFF !important;box-shadow:inset 0 1px 0 rgba(255,255,255,0.35),inset 0 -2px 0 rgba(0,0,0,0.25),0 2px 4px rgba(0,0,0,0.10),0 10px 22px rgba(0,0,0,0.16)}
+.pg-btn-dark:hover{background:#2F8CFF;box-shadow:0 0 28px rgba(47,140,255,0.5);transform:translateY(-3px)}
+.pg-btn-ghost{border:1px solid rgba(20,20,20,0.6);color:#141414 !important;background:linear-gradient(180deg,#FFFFFF 0%,#EFEFEF 100%);box-shadow:inset 0 1px 0 #FFFFFF,inset 0 -2px 0 rgba(0,0,0,0.06),0 2px 4px rgba(0,0,0,0.06),0 10px 22px rgba(0,0,0,0.10)}
+.pg-btn-ghost:hover{background:#141414;box-shadow:0 18px 34px rgba(0,0,0,0.18),0 0 26px rgba(47,140,255,0.45);color:#FFFFFF !important;transform:translateY(-3px)}
+@supports (animation-timeline: view()){.pg-3d,.pg-sec h2{animation:pg-up linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important}}
+/* NAVIGAZIONE */
+@keyframes nv-drop{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+@keyframes nv-in{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+@keyframes nv-ring{0%{box-shadow:0 0 0 0 rgba(20,20,20,0.35)}70%,100%{box-shadow:0 0 0 12px rgba(20,20,20,0)}}
+header .nv{display:flex;align-items:center;gap:2px;padding:5px;border-radius:999px;background:rgba(255,255,255,0.72);border:1px solid rgba(20,20,20,0.10);box-shadow:inset 0 1px 0 #FFFFFF,0 6px 18px rgba(0,0,0,0.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header .nv > *{animation:nv-drop .6s cubic-bezier(.2,.8,.2,1) both}
+header .nv > *:nth-child(2){animation-delay:.06s}header .nv > *:nth-child(3){animation-delay:.12s}header .nv > *:nth-child(4){animation-delay:.18s}header .nv > *:nth-child(5){animation-delay:.24s}header .nv > *:nth-child(6){animation-delay:.3s}header .nv > *:nth-child(7){animation-delay:.36s}
+header .nv .nv-l{position:relative;z-index:0;display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 16px;border-radius:999px;font-size:15px;font-weight:700;letter-spacing:0.01em;color:#141414 !important;text-decoration:none;background:none !important;transition:color .3s}
+header .nv .nv-l::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:#141414;opacity:0;transform:scale(.5);transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .25s}
+header .nv .nv-l:hover,header .nv .nv-dd:hover > .nv-l{color:#FFFFFF !important}
+header .nv .nv-l:hover::before,header .nv .nv-dd:hover > .nv-l::before{opacity:1;transform:none}
+header .nv .nv-l.nv-on{color:#141414 !important}
+header .nv .nv-l.nv-on::after{content:"";position:absolute;left:50%;bottom:5px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#2F8CFF;box-shadow:0 0 8px rgba(47,140,255,0.8)}
+header .nv .nv-l.nv-on:hover{color:#FFFFFF !important}
+header .nv .nv-car{display:inline-block;font-size:11px;color:inherit !important;transition:transform .3s}
+header .nv .nv-dd:hover .nv-car,header .nv .nv-dd:focus-within .nv-car{transform:rotate(180deg)}
+header .nv .nv-dd{position:relative}
+header .nv .nv-menu{position:absolute;top:calc(100% + 14px);left:50%;min-width:320px;padding:10px;border-radius:20px;background:#FFFFFF;border:1px solid rgba(20,20,20,0.10);box-shadow:0 2px 4px rgba(0,0,0,0.06),0 18px 40px rgba(0,0,0,0.16);opacity:0;visibility:hidden;transform:translate(-50%,10px);transition:opacity .25s,transform .3s cubic-bezier(.2,.8,.2,1),visibility .25s;z-index:20}
+header .nv .nv-menu::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+header .nv .nv-dd:hover .nv-menu,header .nv .nv-dd:focus-within .nv-menu{opacity:1;visibility:visible;transform:translate(-50%,0)}
+header .nv .nv-menu a{display:flex;align-items:center;gap:14px;padding:11px 14px;border-radius:12px;text-decoration:none;color:#141414 !important;font-size:15px;font-weight:700;background:none !important;transition:background-color .25s,transform .25s}
+header .nv .nv-menu a span{color:#141414 !important}
+header .nv .nv-menu a b{font-size:13px;letter-spacing:0.1em;color:#9A9A9A !important;min-width:22px;transition:color .25s}
+header .nv .nv-menu a:hover{background-color:#141414 !important;transform:translateX(6px);box-shadow:0 8px 18px rgba(0,0,0,0.18)}
+header .nv .nv-menu a:hover span{color:#FFFFFF !important}
+header .nv .nv-menu a:hover b{color:#BDBDBD !important}
+header .nv .nv-menu a.nv-cur{background-color:rgba(20,20,20,0.08) !important;box-shadow:inset 4px 0 0 #8A8A8A}
+header .nv .nv-menu a.nv-cur b{color:#5A5A5A !important}
+header .nv .nv-menu a.nv-cur:hover{background-color:#141414 !important}
+header .nv .nv-dd:hover .nv-menu a{animation:nv-in .35s cubic-bezier(.2,.8,.2,1) both}
+header .nv .nv-dd:hover .nv-menu a:nth-child(2){animation-delay:.04s}header .nv .nv-dd:hover .nv-menu a:nth-child(3){animation-delay:.08s}header .nv .nv-dd:hover .nv-menu a:nth-child(4){animation-delay:.12s}header .nv .nv-dd:hover .nv-menu a:nth-child(5){animation-delay:.16s}header .nv .nv-dd:hover .nv-menu a:nth-child(6){animation-delay:.2s}
+header .nv .nv-cta{display:inline-flex;align-items:center;min-height:42px;margin-left:6px;padding:0 20px;border-radius:999px;background:#141414 linear-gradient(180deg,rgba(255,255,255,0.2),rgba(255,255,255,0) 55%) !important;color:#FFFFFF !important;font-size:15px;font-weight:700;text-decoration:none;animation:nv-drop .6s .42s both,nv-ring 2.8s ease-out 1.5s infinite;transition:transform .3s,background-color .3s}
+header .nv .nv-cta:hover{transform:translateY(-2px);background-color:#2F8CFF !important}
+@media (max-width: 1180px){header .nv .nv-l{padding:0 11px;font-size:14px}}
+@media (prefers-reduced-motion: reduce){header .nv *,header .nv{animation:none !important}}
+
+/* RESPONSIVE: navigazione */
+@media (max-width: 900px){
+header nav{padding:10px 16px !important;gap:10px !important}
+header nav > a:first-child img{height:30px !important}
+header nav > a:first-child > span > span:first-child{font-size:15px !important}
+header nav > a:first-child > span > span:last-child{font-size:11px !important;letter-spacing:0.03em !important;white-space:nowrap}
+header .nv{width:100%;box-sizing:border-box;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;border-radius:16px;justify-content:flex-start}
+header .nv::-webkit-scrollbar{display:none}
+header .nv > *{flex:none}
+header .nv .nv-menu,header .nv .nv-car{display:none !important}
+header .nv .nv-l{min-height:40px;padding:0 12px;font-size:14px}
+header .nv .nv-cta{min-height:40px;padding:0 16px;font-size:14px;margin-left:4px}
+}
+
+/* RESPONSIVE: pagine Lavori e Caso studio */
+@media (max-width: 900px){
+.pg-hero{min-height:480px !important}
+.pg-hero > div:last-child{padding:96px 20px 56px !important}
+.pg-sec:not(.pg-hero){padding-left:20px !important;padding-right:20px !important;padding-top:56px !important}
+.pg-sec [style*="repeat(4, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+.pg-3d:hover{transform:none !important}
+}
+@media (max-width: 600px){
+.pg-sec [style*="repeat(3, minmax(0, 1fr))"],.pg-sec [style*="repeat(4, minmax(0, 1fr))"]{grid-template-columns:1fr !important}
+.pg-sec [style*="repeat(3, minmax(0, 1fr))"] .pg-kpi,.pg-sec .pg-kpi{padding:20px !important}
+.pg-sec [style*="padding: 56px 40px"]{padding:36px 20px !important}
+.pg-sec a.pg-3d.pg-wide > div:last-child{padding:28px 20px !important}
+}
+header .nv .nv-new{display:inline-flex;align-items:center;margin-left:2px;padding:2px 7px;border-radius:999px;font-size:10px;letter-spacing:0.08em;text-transform:uppercase;background:#FFC23A;color:#141414 !important;line-height:1.4}
+</style>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<div style="font-family: 'Century Gothic', CenturyGothic, 'URW Gothic', 'URW Gothic L', 'Didact Gothic', sans-serif; font-weight: 700; color: #141414; min-height: 100vh; background: linear-gradient(100deg, #FFFFFF 0%, #F6F6F6 30%, #E6E6E6 65%, #D2D2D2 100%) fixed #F2F2F2">
+
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.75); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(20,20,20,0.12)">
+<nav aria-label="Principale" style="max-width: 1240px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: #141414">
+<img src="img/c8ea575022.svg" alt="" style="height: 36px; width: auto; display: block; filter: invert(1)">
+<span style="font-size: 18px; letter-spacing: 0.02em">PISETTA ENGINEERING</span>
+</a>
+<div class="nv" role="navigation" aria-label="Pagine del sito">
+<a class="nv-l" href="index.html">Home</a>
+<a class="nv-l" href="index.html#chi-sono">Chi sono</a>
+<a class="nv-l" href="index.html#servizi">Servizi</a>
+<div class="nv-dd"><a class="nv-l" href="index.html#processo" aria-haspopup="true">Il processo <span class="nv-car" aria-hidden="true">▾</span></a><div class="nv-menu"><a href="fase-01.html" class=""><b>01</b><span>Rilievo e modello BIM</span></a><a href="fase-02.html" class=""><b>02</b><span>Progetto architettonico</span></a><a href="fase-03.html" class=""><b>03</b><span>Progetto esecutivo</span></a><a href="fase-04.html" class=""><b>04</b><span>Pianificazione</span></a><a href="fase-05.html" class=""><b>05</b><span>Cantiere</span></a><a href="fase-06.html" class=""><b>06</b><span>Consegna</span></a></div></div>
+<a class="nv-l" href="metodo.html">Metodo</a>
+<a class="nv-l nv-on" href="lavori.html">Lavori</a>
+<a class="nv-l" href="app.html">App <span class="nv-new">2027</span></a>
+<a class="nv-cta" href="contatti.html">Contattami</a>
+</div>
+</nav>
+</header>
+
+<section class="pg-hero pg-sec" aria-labelledby="pg-t" style="position: relative; overflow: hidden; min-height: 600px; display: flex; align-items: flex-end; color: #FFFFFF">
+<img class="pg-bg" src="img/4947f6bf32.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(0.55)">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.55) 100%)"></div>
+<div style="position: relative; z-index: 2; width: 100%; max-width: 1240px; margin: 0 auto; padding: 120px 32px 80px; box-sizing: border-box; text-align: center">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.2em">PORTFOLIO</p>
+<h1 id="pg-t" style="margin: 16px 0 0; font-size: clamp(40px, 5.6vw, 72px); line-height: 1.04; font-weight: 100">Lavori <span style="font-weight: 700">realizzati</span></h1>
+<p style="margin: 28px auto 0; max-width: 760px; font-size: 20px; line-height: 1.6; color: #F0F0F0; font-weight: 100">Residenze, ville, condomini e opere pubbliche tra Trentino e Svizzera. Per ognuno: cosa abbiamo costruito e di cosa mi sono occupato.</p>
+<div class="pg-pills" style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center"><span style="padding: 10px 18px; border: 1px solid rgba(255,255,255,0.55); border-radius: 999px; font-size: 14px; background: rgba(255,255,255,0.14); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px)">Italia · Svizzera</span><span style="padding: 10px 18px; border: 1px solid rgba(255,255,255,0.55); border-radius: 999px; font-size: 14px; background: rgba(255,255,255,0.14); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px)">Progetto · Direzione · Project Management</span></div>
+</div>
+</section>
+
+<section class="pg-sec" aria-label="In sintesi" style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 24px; box-sizing: border-box">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
+<div class="pg-3d pg-kpi" style="border-radius: 18px; padding: 28px; text-align: center"><p style="margin: 0; font-size: 56px; line-height: 1">21</p><p style="margin: 10px 0 0; font-size: 13px; letter-spacing: 0.14em; color: #4A4A4A">PROGETTI IN PORTFOLIO</p></div>
+<div class="pg-3d pg-kpi" style="border-radius: 18px; padding: 28px; text-align: center"><p style="margin: 0; font-size: 56px; line-height: 1">15</p><p style="margin: 10px 0 0; font-size: 13px; letter-spacing: 0.14em; color: #4A4A4A">IN ITALIA</p></div>
+<div class="pg-3d pg-kpi" style="border-radius: 18px; padding: 28px; text-align: center"><p style="margin: 0; font-size: 56px; line-height: 1">6</p><p style="margin: 10px 0 0; font-size: 13px; letter-spacing: 0.14em; color: #4A4A4A">IN SVIZZERA</p></div>
+</div>
+</section>
+
+<section class="pg-sec" aria-labelledby="lv-t" style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 40px; box-sizing: border-box">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: 48px">
+<p style="margin: 0 0 16px; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #2F8CFF">Progetti</p>
+<h2 id="lv-t" style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.01em; font-weight: 100">Tutti i <span style="font-weight: 700">lavori</span>.</h2>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; margin: -16px 0 48px">
+<div role="group" aria-label="Filtra per paese" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px">
+<button type="button" class="lv-f" data-key="c" data-val="Tutti" aria-pressed="true">Tutti</button><button type="button" class="lv-f" data-key="c" data-val="Italia" aria-pressed="false">Italia</button><button type="button" class="lv-f" data-key="c" data-val="Svizzera" aria-pressed="false">Svizzera</button>
+</div>
+<div role="group" aria-label="Filtra per attività" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px">
+<button type="button" class="lv-f" data-key="r" data-val="Tutti" aria-pressed="true">Tutti</button><button type="button" class="lv-f" data-key="r" data-val="Progetto esecutivo e BIM" aria-pressed="false">Progetto esecutivo e BIM</button><button type="button" class="lv-f" data-key="r" data-val="Progettazione" aria-pressed="false">Progettazione</button><button type="button" class="lv-f" data-key="r" data-val="Direzione e gestione lavori" aria-pressed="false">Direzione e gestione lavori</button>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 32px 24px">
+<div class="lv-item" data-c="Italia" data-k="ese dl" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/d4b9572686.jpg" alt="Living il Rosetta, San Martino di Castrozza (TN)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Living il Rosetta</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">San Martino di Castrozza (TN)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progetto esecutivo BIM, Project manager e Site Manager</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="ese dl" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/4947f6bf32.jpg" alt="9 appartamenti La Palma, Bolognano (TN)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">9 appartamenti La Palma</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Bolognano (TN)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progetto esecutivo BIM, Project manager e Site Manager</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="ese dl" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/65e5d0395f.jpg" alt="6 appartamenti La Cascata, Povo, Trento"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">6 appartamenti La Cascata</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Povo, Trento</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progetto esecutivo BIM, Site Manager</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="ese dl" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/ecbbb4edb4.jpg" alt="Conad via Maccani, Trento"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Conad via Maccani</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Trento</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progetto esecutivo BIM, Project manager e Site Manager</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="ese dl" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/aac0485bd8.jpg" alt="9 appartamenti Le Ali, Villazzano, Trento"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">9 appartamenti Le Ali</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Villazzano, Trento</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progetto esecutivo BIM, Responsabile dei lavori chiavi in mano</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="dl prog" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/b10f59abf5.jpg" alt="Villa Mirella, Segonzano, Val di Cembra (TN)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Villa Mirella</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Segonzano, Val di Cembra (TN)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progettazione architettonica e strutturale, Direzione dei lavori</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="dl prog" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/11ac3bfed6.jpg" alt="Condominio Manzoni, Albiano (TN)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Condominio Manzoni</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Albiano (TN)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progettazione architettonica e strutturale, Direzione dei lavori</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="prog" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/20537ce9c1.jpg" alt="Caserma dei Vigili del Fuoco, Albiano (TN)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Caserma dei Vigili del Fuoco</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Albiano (TN)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progettazione dell’impianto elettrico e idraulico</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="prog" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/451c35763d.jpg" alt="Tettoia in legno Bettega, Novaledo (TN)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Tettoia in legno Bettega</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Novaledo (TN)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progettazione strutturale</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="dl prog" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/f89b7bce4c.jpg" alt="Villa Gardiciola, Baselga di Pinè (TN)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Villa Gardiciola</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Baselga di Pinè (TN)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progettazione architettonica e strutturale, Direzione dei lavori</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="ese dl" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/333975c52c.jpg" alt="Villa Rossi, Roncone (TN)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Villa Rossi</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Roncone (TN)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progetto esecutivo, Responsabile dei lavori</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="ese dl" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/2c22412b1a.jpg" alt="Villa Trentini, Povo, Trento"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Villa Trentini</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Povo, Trento</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progetto esecutivo, Responsabile dei lavori</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="ese dl" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/5337d6a6a0.jpg" alt="Sopraelevazione Marchetti, Suvereto (LI)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Sopraelevazione Marchetti</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Suvereto (LI)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progetto esecutivo, Direzione dei lavori</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="dl prog" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/6da7d61f33.jpg" alt="Villa Drudi, Segonzano, Val di Cembra (TN)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Villa Drudi</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Segonzano, Val di Cembra (TN)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progettazione strutturale, Responsabile dei lavori</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Svizzera" data-k="ese dl" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/2f3bb32963.jpg" alt="Villa Boisco, Villa Luganese (CH)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Svizzera</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Villa Boisco</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Villa Luganese (CH)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progetto esecutivo, Responsabile dei lavori</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Italia" data-k="ese dl prog" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/e5c7a38227.jpg" alt="Villa Botta, Bezzecca (TN)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Italia</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Villa Botta</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Bezzecca (TN)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progettazione strutturale, Progetto esecutivo, Responsabile dei lavori</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Svizzera" data-k="dl" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/439d242de9.jpg" alt="Condominio Poleggio, Poleggio (CH)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Svizzera</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Condominio Poleggio</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Poleggio (CH)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Responsabile dei lavori, Direzione dei lavori</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Svizzera" data-k="prog" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/e2593327c8.jpg" alt="Casette Sorte, Lostallo (CH)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Svizzera</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Casette Sorte</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Lostallo (CH)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progettazione architettonica</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Svizzera" data-k="dl prog" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/d68ef1eb9a.jpg" alt="Residenza Le Terrazze, Zizers (CH)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Svizzera</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Residenza Le Terrazze</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Zizers (CH)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progettazione architettonica e strutturale, Responsabile dei lavori</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Svizzera" data-k="ese dl" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/87783b21c4.jpg" alt="Furna-Haus, Furna (CH)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Svizzera</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Furna-Haus</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Furna (CH)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progetto esecutivo, Direzione dei lavori</p>
+</div>
+</article>
+</div>
+<div class="lv-item" data-c="Svizzera" data-k="prog" style="display: contents">
+<article class="pg-3d" style="border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div class="pg-media"><img src="img/f0ce3f9318.jpg" alt="Reitsport, Felsberg (CH)"><span style="position: absolute; z-index: 1; left: 16px; top: 16px; background: rgba(255,255,255,0.88); color: #141414; font-size: 12px; letter-spacing: 0.06em; padding: 6px 12px; border-radius: 999px">Svizzera</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; text-align: center; flex: 1">
+<h3 style="margin: 0; font-size: 21px; line-height: 1.2">Reitsport</h3>
+<p style="margin: 0; color: #2F8CFF; font-size: 14px">Felsberg (CH)</p>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid rgba(20,20,20,0.10); color: #4A4A4A; font-size: 14px; line-height: 1.55; font-weight: 100">Progettazione strutturale delle opere in cemento</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+
+
+<section class="pg-sec" aria-labelledby="cta-t" style="max-width: 1240px; margin: 0 auto; padding: 96px 32px 120px; box-sizing: border-box">
+<div class="pg-3d pg-wide" style="border-radius: 24px; padding: 56px 40px; text-align: center">
+<h2 id="cta-t" style="margin: 0; font-size: clamp(30px, 3.6vw, 46px); line-height: 1.1; font-weight: 100">Hai un progetto <span style="font-weight: 700">da far partire</span>?</h2>
+<p style="margin: 18px auto 0; max-width: 620px; font-size: 17px; line-height: 1.6; color: #4A4A4A; font-weight: 100">Una chiamata conoscitiva di mezz'ora per capire obiettivi, tempi e budget. Senza impegno.</p>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: center">
+<a class="pg-btn pg-btn-dark" href="contatti.html">Contattami</a>
+<a class="pg-btn pg-btn-ghost" href="index.html">Scopri il metodo</a>
+</div>
+</div>
+</section>
+
+<footer style="position: relative; z-index: 1; border-top: 1px solid rgba(20,20,20,0.12)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #4A4A4A; font-weight: 100">
+<p style="margin: 0">© 2026 Pisetta Engineering · ing. Andrea Pisetta · P.IVA IT02751630225</p>
+<div style="display: flex; gap: 24px"><a href="https://www.instagram.com/pisetta_engineering" style="color: #4A4A4A">Instagram</a><a href="https://www.linkedin.com/in/pisettaengineering" target="_blank" rel="noopener" style="color: #4A4A4A">LinkedIn</a></div>
+</div>
+</footer>
+<nav class="mb-bar" aria-label="Contatto rapido"><a class="mb-t" href="tel:+393281263908"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Chiama</a><a class="mb-c" href="contatti.html">Contattami</a></nav>
+
+
+</div>
+</body>
+</html>

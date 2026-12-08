@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy e cookie — Pisetta Engineering</title>
+<meta name="description" content="Informativa privacy e cookie del sito pisettaengineering.com."><meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>@font-face{font-family:"Didact Gothic";src:url("fonts/DidactGothic-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}</style>
+<style>
+body{margin:0;background:#F2F2F2}
+a{color:#2A2A2A}a:hover{color:#2F8CFF}
+@keyframes pg-up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes pg-zoom{from{transform:scale(1.04)}to{transform:scale(1.14)}}
+@keyframes pg-bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pg-gold{0%,100%{box-shadow:0 0 0 rgba(255,194,58,0);border-color:rgba(20,20,20,0.12)}50%{box-shadow:0 0 26px rgba(255,194,58,0.7);border-color:#FFC23A}}
+@keyframes pg-dot{0%,100%{box-shadow:0 0 0 0 rgba(47,140,255,0.6)}50%{box-shadow:0 0 0 10px rgba(47,140,255,0)}}
+div:has(> header)::before{content:"";position:fixed;left:50%;top:50%;width:min(72vw,820px);height:min(72vw,820px);transform:translate(-50%,-50%);background:url(img/c8ea575022.svg) center/contain no-repeat;filter:invert(1);opacity:0.06;pointer-events:none;z-index:0}
+.pg-hero h1,.pg-hero p,.pg-hero .pg-pills{animation:pg-up 1s cubic-bezier(.2,.7,.2,1) both}
+.pg-hero p{animation-delay:.2s}.pg-hero .pg-pills{animation-delay:.35s}
+.pg-bg{animation:pg-zoom 24s ease-in-out infinite alternate}
+.pg-3d{position:relative;background:linear-gradient(180deg,rgba(255,255,255,0.96) 0%,rgba(248,248,248,0.9) 100%);border:1px solid rgba(20,20,20,0.10);box-shadow:inset 0 1px 0 rgba(255,255,255,1),inset 0 -1px 0 rgba(0,0,0,0.05),0 2px 4px rgba(0,0,0,0.06),0 14px 28px rgba(0,0,0,0.10),0 34px 60px -10px rgba(0,0,0,0.12);transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,border-color .3s;transform-style:preserve-3d}
+.pg-3d:hover{transform:perspective(900px) rotateX(5deg) rotateY(-5deg) translateY(-10px);border-color:#9A9A9A;box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 4px 8px rgba(0,0,0,0.08),0 24px 44px rgba(0,0,0,0.14),0 0 30px rgba(20,20,20,0.16)}
+.pg-wide:hover{transform:perspective(1600px) rotateX(2deg) translateY(-6px)}
+.pg-media{position:relative;overflow:hidden;aspect-ratio:4/3;background:#EEEEEE}
+.pg-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.pg-3d:hover .pg-media img{transform:scale(1.06)}
+.pg-media::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,0.28) 0%,rgba(255,255,255,0) 28%,rgba(0,0,0,0) 65%,rgba(0,0,0,0.22) 100%)}
+.pg-pill{display:inline-block;padding:10px 18px;border:1px solid rgba(20,20,20,0.12);border-radius:999px;font-size:14px;background:linear-gradient(180deg,#FFFFFF,#F4F4F4);box-shadow:inset 0 1px 0 #FFFFFF,0 2px 4px rgba(0,0,0,0.06),0 8px 16px rgba(0,0,0,0.08)}
+.pg-sec{position:relative;z-index:1}
+.pg-sec+.pg-sec::before{content:"";display:block;width:min(640px,70%);height:1px;margin:0 auto 0;background:linear-gradient(90deg,rgba(20,20,20,0),rgba(20,20,20,0.35),rgba(20,20,20,0))}
+.pg-kpi{animation:pg-gold 6s ease-in-out infinite}
+.pg-kpi:nth-child(2){animation-delay:2s}.pg-kpi:nth-child(3){animation-delay:4s}
+.pg-bar{transform-origin:left;animation:pg-bar 2.4s cubic-bezier(.2,.7,.2,1) both}
+.pg-step-dot{animation:pg-dot 2.4s ease-out infinite}
+.pg-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;text-decoration:none;font-size:15px;transition:transform .3s,background-color .3s,box-shadow .3s}
+.pg-btn-dark{background:#141414 linear-gradient(180deg,rgba(255,255,255,0.22) 0%,rgba(255,255,255,0) 55%);color:#FFFFFF !important;box-shadow:inset 0 1px 0 rgba(255,255,255,0.35),inset 0 -2px 0 rgba(0,0,0,0.25),0 2px 4px rgba(0,0,0,0.10),0 10px 22px rgba(0,0,0,0.16)}
+.pg-btn-dark:hover{background:#2F8CFF;box-shadow:0 0 28px rgba(47,140,255,0.5);transform:translateY(-3px)}
+.pg-btn-ghost{border:1px solid rgba(20,20,20,0.6);color:#141414 !important;background:linear-gradient(180deg,#FFFFFF 0%,#EFEFEF 100%);box-shadow:inset 0 1px 0 #FFFFFF,inset 0 -2px 0 rgba(0,0,0,0.06),0 2px 4px rgba(0,0,0,0.06),0 10px 22px rgba(0,0,0,0.10)}
+.pg-btn-ghost:hover{background:#141414;box-shadow:0 18px 34px rgba(0,0,0,0.18),0 0 26px rgba(47,140,255,0.45);color:#FFFFFF !important;transform:translateY(-3px)}
+@supports (animation-timeline: view()){.pg-3d,.pg-sec h2{animation:pg-up linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important}}
+/* NAVIGAZIONE */
+@keyframes nv-drop{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+@keyframes nv-in{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+@keyframes nv-ring{0%{box-shadow:0 0 0 0 rgba(20,20,20,0.35)}70%,100%{box-shadow:0 0 0 12px rgba(20,20,20,0)}}
+header .nv{display:flex;align-items:center;gap:2px;padding:5px;border-radius:999px;background:rgba(255,255,255,0.72);border:1px solid rgba(20,20,20,0.10);box-shadow:inset 0 1px 0 #FFFFFF,0 6px 18px rgba(0,0,0,0.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header .nv > *{animation:nv-drop .6s cubic-bezier(.2,.8,.2,1) both}
+header .nv > *:nth-child(2){animation-delay:.06s}header .nv > *:nth-child(3){animation-delay:.12s}header .nv > *:nth-child(4){animation-delay:.18s}header .nv > *:nth-child(5){animation-delay:.24s}header .nv > *:nth-child(6){animation-delay:.3s}header .nv > *:nth-child(7){animation-delay:.36s}
+header .nv .nv-l{position:relative;z-index:0;display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 16px;border-radius:999px;font-size:15px;font-weight:700;letter-spacing:0.01em;color:#141414 !important;text-decoration:none;background:none !important;transition:color .3s}
+header .nv .nv-l::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:#141414;opacity:0;transform:scale(.5);transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .25s}
+header .nv .nv-l:hover,header .nv .nv-dd:hover > .nv-l{color:#FFFFFF !important}
+header .nv .nv-l:hover::before,header .nv .nv-dd:hover > .nv-l::before{opacity:1;transform:none}
+header .nv .nv-l.nv-on{color:#141414 !important}
+header .nv .nv-l.nv-on::after{content:"";position:absolute;left:50%;bottom:5px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#2F8CFF;box-shadow:0 0 8px rgba(47,140,255,0.8)}
+header .nv .nv-l.nv-on:hover{color:#FFFFFF !important}
+header .nv .nv-car{display:inline-block;font-size:11px;color:inherit !important;transition:transform .3s}
+header .nv .nv-dd:hover .nv-car,header .nv .nv-dd:focus-within .nv-car{transform:rotate(180deg)}
+header .nv .nv-dd{position:relative}
+header .nv .nv-menu{position:absolute;top:calc(100% + 14px);left:50%;min-width:320px;padding:10px;border-radius:20px;background:#FFFFFF;border:1px solid rgba(20,20,20,0.10);box-shadow:0 2px 4px rgba(0,0,0,0.06),0 18px 40px rgba(0,0,0,0.16);opacity:0;visibility:hidden;transform:translate(-50%,10px);transition:opacity .25s,transform .3s cubic-bezier(.2,.8,.2,1),visibility .25s;z-index:20}
+header .nv .nv-menu::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+header .nv .nv-dd:hover .nv-menu,header .nv .nv-dd:focus-within .nv-menu{opacity:1;visibility:visible;transform:translate(-50%,0)}
+header .nv .nv-menu a{display:flex;align-items:center;gap:14px;padding:11px 14px;border-radius:12px;text-decoration:none;color:#141414 !important;font-size:15px;font-weight:700;background:none !important;transition:background-color .25s,transform .25s}
+header .nv .nv-menu a span{color:#141414 !important}
+header .nv .nv-menu a b{font-size:13px;letter-spacing:0.1em;color:#9A9A9A !important;min-width:22px;transition:color .25s}
+header .nv .nv-menu a:hover{background-color:#141414 !important;transform:translateX(6px);box-shadow:0 8px 18px rgba(0,0,0,0.18)}
+header .nv .nv-menu a:hover span{color:#FFFFFF !important}
+header .nv .nv-menu a:hover b{color:#BDBDBD !important}
+header .nv .nv-menu a.nv-cur{background-color:rgba(20,20,20,0.08) !important;box-shadow:inset 4px 0 0 #8A8A8A}
+header .nv .nv-menu a.nv-cur b{color:#5A5A5A !important}
+header .nv .nv-menu a.nv-cur:hover{background-color:#141414 !important}
+header .nv .nv-dd:hover .nv-menu a{animation:nv-in .35s cubic-bezier(.2,.8,.2,1) both}
+header .nv .nv-dd:hover .nv-menu a:nth-child(2){animation-delay:.04s}header .nv .nv-dd:hover .nv-menu a:nth-child(3){animation-delay:.08s}header .nv .nv-dd:hover .nv-menu a:nth-child(4){animation-delay:.12s}header .nv .nv-dd:hover .nv-menu a:nth-child(5){animation-delay:.16s}header .nv .nv-dd:hover .nv-menu a:nth-child(6){animation-delay:.2s}
+header .nv .nv-cta{display:inline-flex;align-items:center;min-height:42px;margin-left:6px;padding:0 20px;border-radius:999px;background:#141414 linear-gradient(180deg,rgba(255,255,255,0.2),rgba(255,255,255,0) 55%) !important;color:#FFFFFF !important;font-size:15px;font-weight:700;text-decoration:none;animation:nv-drop .6s .42s both,nv-ring 2.8s ease-out 1.5s infinite;transition:transform .3s,background-color .3s}
+header .nv .nv-cta:hover{transform:translateY(-2px);background-color:#2F8CFF !important}
+@media (max-width: 1180px){header .nv .nv-l{padding:0 11px;font-size:14px}}
+@media (prefers-reduced-motion: reduce){header .nv *,header .nv{animation:none !important}}
+
+/* RESPONSIVE: navigazione */
+@media (max-width: 900px){
+header nav{padding:10px 16px !important;gap:10px !important}
+header nav > a:first-child img{height:30px !important}
+header nav > a:first-child span{font-size:15px !important}
+header .nv{width:100%;box-sizing:border-box;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;border-radius:16px;justify-content:flex-start}
+header .nv::-webkit-scrollbar{display:none}
+header .nv > *{flex:none}
+header .nv .nv-menu,header .nv .nv-car{display:none !important}
+header .nv .nv-l{min-height:40px;padding:0 12px;font-size:14px}
+header .nv .nv-cta{min-height:40px;padding:0 16px;font-size:14px;margin-left:4px}
+}
+
+/* RESPONSIVE: pagine Lavori e Caso studio */
+@media (max-width: 900px){
+.pg-hero{min-height:480px !important}
+.pg-hero > div:last-child{padding:96px 20px 56px !important}
+.pg-sec:not(.pg-hero){padding-left:20px !important;padding-right:20px !important;padding-top:56px !important}
+.pg-sec [style*="repeat(4, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+.pg-3d:hover{transform:none !important}
+}
+@media (max-width: 600px){
+.pg-sec [style*="repeat(3, minmax(0, 1fr))"],.pg-sec [style*="repeat(4, minmax(0, 1fr))"]{grid-template-columns:1fr !important}
+.pg-sec [style*="repeat(3, minmax(0, 1fr))"] .pg-kpi,.pg-sec .pg-kpi{padding:20px !important}
+.pg-sec [style*="padding: 56px 40px"]{padding:36px 20px !important}
+.pg-sec a.pg-3d.pg-wide > div:last-child{padding:28px 20px !important}
+}
+header .nv .nv-new{display:inline-flex;align-items:center;margin-left:2px;padding:2px 7px;border-radius:999px;font-size:10px;letter-spacing:0.08em;text-transform:uppercase;background:#FFC23A;color:#141414 !important;line-height:1.4}
+</style>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<div style="font-family: 'Century Gothic', CenturyGothic, 'URW Gothic', 'URW Gothic L', 'Didact Gothic', sans-serif; font-weight: 700; color: #141414; min-height: 100vh; background: linear-gradient(100deg, #FFFFFF 0%, #F6F6F6 30%, #E6E6E6 65%, #D2D2D2 100%) fixed #F2F2F2">
+
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.75); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(20,20,20,0.12)">
+<nav aria-label="Principale" style="max-width: 1240px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: #141414">
+<img src="img/c8ea575022.svg" alt="" style="height: 36px; width: auto; display: block; filter: invert(1)">
+<span style="font-size: 18px; letter-spacing: 0.02em">PISETTA ENGINEERING</span>
+</a>
+<div class="nv" role="navigation" aria-label="Pagine del sito">
+<a class="nv-l" href="index.html">Home</a>
+<a class="nv-l" href="index.html#chi-sono">Chi sono</a>
+<a class="nv-l" href="index.html#servizi">Servizi</a>
+<div class="nv-dd"><a class="nv-l" href="index.html#processo" aria-haspopup="true">Il processo <span class="nv-car" aria-hidden="true">▾</span></a><div class="nv-menu"><a href="fase-01.html" class=""><b>01</b><span>Rilievo e modello BIM</span></a><a href="fase-02.html" class=""><b>02</b><span>Progetto architettonico</span></a><a href="fase-03.html" class=""><b>03</b><span>Progetto esecutivo</span></a><a href="fase-04.html" class=""><b>04</b><span>Pianificazione</span></a><a href="fase-05.html" class=""><b>05</b><span>Cantiere</span></a><a href="fase-06.html" class=""><b>06</b><span>Consegna</span></a></div></div>
+<a class="nv-l" href="metodo.html">Metodo</a>
+<a class="nv-l" href="lavori.html">Lavori</a>
+<a class="nv-l" href="app.html">App <span class="nv-new">2027</span></a>
+<a class="nv-cta" href="contatti.html">Contattami</a>
+</div>
+</nav>
+</header>
+<main style="position: relative; z-index: 1; max-width: 820px; margin: 0 auto; padding: 96px 24px 96px; box-sizing: border-box">
+<p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.2em; color: #2F8CFF">INFORMATIVA</p>
+<h1 style="margin: 0; font-size: clamp(34px, 4.4vw, 52px); line-height: 1.06; font-weight: 100">Privacy e <span style="font-weight: 700">cookie</span></h1>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">Informativa ai sensi degli artt. 13 e 14 del Regolamento (UE) 2016/679 (GDPR) per chi visita il sito pisettaengineering.com e per chi usa il modulo contatti. Ultimo aggiornamento: dicembre 2026.</p>
+<h2 style="margin: 40px 0 12px; font-size: 22px">Titolare del trattamento</h2>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">Ing. Andrea Pisetta — Pisetta Engineering, P.IVA IT02751630225, Via di Gardiciola 7, 38042 Baselga di Pinè (TN). Email: <a href="mailto:info@pisettaengineering.com">info@pisettaengineering.com</a>.</p>
+<h2 style="margin: 40px 0 12px; font-size: 22px">Quali dati raccogliamo</h2>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100"><b>Dati inviati con il modulo contatti</b>: nome e cognome, azienda (facoltativo), email, telefono (facoltativo), tipo di incarico e il testo del messaggio.</p>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100"><b>Dati inviati con il modulo "Tienimi informato"</b> (pagina App): nome ed email.</p>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100"><b>Dati di navigazione</b>: i server del fornitore dell'hosting registrano in modo automatico dati tecnici come indirizzo IP, data e ora della richiesta e pagina visitata, necessari al funzionamento e alla sicurezza del sito.</p>
+<h2 style="margin: 40px 0 12px; font-size: 22px">Perché e su quale base</h2>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">Rispondere alla tua richiesta e, se lo chiedi, preparare un'offerta: base giuridica le misure precontrattuali richieste dall'interessato (art. 6.1.b GDPR). Garantire il funzionamento e la sicurezza del sito: legittimo interesse del titolare (art. 6.1.f GDPR).</p>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">Inviarti aggiornamenti sul lancio e sulle novità dell'app PM Real Estate, se ti iscrivi con il modulo "Tienimi informato": base giuridica il tuo consenso (art. 6.1.a GDPR), che puoi revocare in ogni momento scrivendo a info@pisettaengineering.com.</p>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">I dati non sono usati per newsletter o pubblicità senza un tuo consenso specifico, e non sono ceduti a terzi.</p>
+<h2 style="margin: 40px 0 12px; font-size: 22px">Per quanto tempo</h2>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">Le iscrizioni a "Tienimi informato" sono conservate fino alla revoca del consenso o, al più tardi, 12 mesi dopo il lancio dell'app.</p>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">I messaggi ricevuti sono conservati per il tempo necessario a gestire la richiesta e comunque non oltre 24 mesi, salvo che ne nasca un rapporto professionale: in quel caso valgono i tempi previsti dalla legge per la documentazione contabile e fiscale.</p>
+<h2 style="margin: 40px 0 12px; font-size: 22px">Chi tratta i dati per nostro conto</h2>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">GitHub, Inc. (USA), fornitore dell'hosting del sito (GitHub Pages), che agisce come responsabile del trattamento.</p>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">Web3Forms, servizio che inoltra via email a info@pisettaengineering.com i messaggi inviati con i moduli del sito, che agisce come responsabile del trattamento.</p>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">Il trasferimento dei dati verso Paesi extra UE avviene con le garanzie previste dal GDPR (clausole contrattuali standard e, dove applicabile, EU-US Data Privacy Framework).</p>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">Infomaniak Network SA (Svizzera), fornitore del dominio e della posta elettronica, che agisce come responsabile del trattamento. La Svizzera è riconosciuta dalla Commissione europea come Paese con un livello di protezione adeguato.</p>
+<h2 style="margin: 40px 0 12px; font-size: 22px">I tuoi diritti</h2>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">Puoi chiedere in ogni momento accesso, rettifica, cancellazione, limitazione del trattamento, portabilità dei dati e opporti al trattamento, scrivendo a <a href="mailto:info@pisettaengineering.com">info@pisettaengineering.com</a>. Hai inoltre diritto di presentare reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">garanteprivacy.it</a>).</p>
+<h2 id="cookie" style="margin: 40px 0 12px; font-size: 22px">Cookie</h2>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">Questo sito non usa cookie di profilazione né strumenti di statistica o pubblicità di terze parti, e non carica caratteri o contenuti da server esterni. Per questo non viene mostrato alcun banner per il consenso.</p>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #2A2A2A; font-weight: 100">I link esterni (LinkedIn, Instagram) portano a siti con proprie informative, che si applicano solo quando li visiti.</p>
+</main>
+<footer style="position: relative; z-index: 1; border-top: 1px solid rgba(20,20,20,0.12)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #4A4A4A; font-weight: 100">
+<p style="margin: 0">© 2026 Pisetta Engineering · ing. Andrea Pisetta · P.IVA IT02751630225</p>
+<div style="display: flex; gap: 24px"><a href="https://www.instagram.com/pisetta_engineering" style="color: #4A4A4A">Instagram</a><a href="https://www.linkedin.com/in/pisettaengineering" target="_blank" rel="noopener" style="color: #4A4A4A">LinkedIn</a></div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
