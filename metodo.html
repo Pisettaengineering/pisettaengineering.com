@@ -322,6 +322,20 @@ header .nv .nv-cta:hover{transform:translateY(-2px);background-color:#2F8CFF !im
 .sl .sl-zone,.sl .sl-bud{animation:sl-in 10s linear infinite}
 .sl .sl-plan{stroke-dasharray:1;stroke-dashoffset:1;animation:sl-draw 10s cubic-bezier(.45,0,.3,1) infinite}
 .sl .sl-sal,.sl .sl-ac{stroke-dasharray:1;stroke-dashoffset:1;animation:sl-salk 10s linear infinite}
+/* Curva Earned Value in 3D: il foglio inclinato e le curve staccate dal foglio */
+.ev3d{perspective:1400px;perspective-origin:50% 30%}
+.ev3d .ev-sheet{transform-style:preserve-3d;transform:rotateX(12deg) rotateY(-7deg) rotateZ(0.6deg);transform-origin:50% 60%;background:linear-gradient(160deg,#FFFFFF 0%,#F4F5F7 100%) !important;box-shadow:0 2px 0 rgba(255,255,255,0.9) inset,0 30px 50px -18px rgba(0,0,0,0.35),0 60px 90px -40px rgba(20,20,20,0.35),-18px 26px 40px -24px rgba(47,140,255,0.25);transition:transform .9s cubic-bezier(.2,.7,.2,1),box-shadow .9s;animation:ev-float 7s ease-in-out infinite}
+.ev3d .ev-sheet:hover{transform:rotateX(4deg) rotateY(-2deg) translateY(-6px);animation-play-state:paused}
+@keyframes ev-float{0%,100%{translate:0 0}50%{translate:0 -8px}}
+.ev3d .sl .sl-plan,.ev3d .sl .sl-bud path{filter:drop-shadow(-3px 9px 4px rgba(0,0,0,0.22))}
+.ev3d .sl .sl-sal{filter:drop-shadow(0 0 6px rgba(47,140,255,0.75)) drop-shadow(-5px 14px 6px rgba(20,40,80,0.30)) !important}
+.ev3d .sl .sl-ac,.ev3d .sl .sl-var path{filter:drop-shadow(-5px 14px 6px rgba(120,30,20,0.28))}
+.ev3d .sl .sl-pt circle,.ev3d .sl .sl-now circle{filter:drop-shadow(-3px 8px 3px rgba(0,0,0,0.35))}
+.ev3d .sl .sl-gap rect{filter:drop-shadow(-6px 16px 10px rgba(0,0,0,0.35))}
+.ev3d .sl-f{box-shadow:-6px 14px 22px -10px rgba(0,0,0,0.25)}
+@media (max-width:700px){.ev3d .ev-sheet{transform:rotateX(6deg) rotateY(-3deg)}}
+@media (prefers-reduced-motion:reduce){.ev3d .ev-sheet{animation:none}}
+
 .sl .sl-lbl{animation:sl-in 10s linear infinite}
 .sl .sl-pt{opacity:0;transform-box:fill-box;transform-origin:center bottom;animation:sl-pt 10s cubic-bezier(.2,.8,.2,1) infinite}
 .sl .sl-p1{animation-name:sl-pt1}.sl .sl-p2{animation-name:sl-pt2}.sl .sl-p3{animation-name:sl-pt3}.sl .sl-p4{animation-name:sl-pt4}
@@ -688,8 +702,8 @@ header .nv .nv-new{display:inline-flex;align-items:center;margin-left:2px;paddin
 <div style="height: 4px; background: rgba(20,20,20,0.083); border-radius: 4px; overflow: hidden"><div class="cr-bar" style="height: 4px; width: 66%; background: #141414; border-radius: 4px; box-shadow: 0 0 8px #2F8CFF; animation-delay: 0.45s"></div></div>
 </div>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px">
-<div style="flex: 999 1 560px; min-width: 0; border: 1px solid rgba(20,20,20,0.165); border-radius: 18px; padding: 24px; box-sizing: border-box; background: rgba(255,255,255,0.73)">
+<div class="ev3d" style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px">
+<div class="ev-sheet" style="flex: 999 1 560px; min-width: 0; border: 1px solid rgba(20,20,20,0.165); border-radius: 18px; padding: 24px; box-sizing: border-box; background: rgba(255,255,255,0.73)">
 <p style="margin: 0 0 4px; font-size: 12px; letter-spacing: 0.14em; color: #2A2A2A">AVANZAMENTO ECONOMICO · CURVA EARNED VALUE</p>
 <p style="margin: 0 0 14px; font-size: 11px; line-height: 1.4; color: #4A4A4A; font-weight: 100">A ogni stato di avanzamento confronto il valore dei lavori eseguiti (EV) con il previsto (PV) e con il costo reale (AC), e aggiorno la stima a finire (EAC)</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 12px; font-size: 13px; font-weight: 100; color: #2A2A2A"><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 26px; height: 3px; border-radius: 2px; background: #8A8A8A;"></span><b>PV</b>&nbsp;previsto</span><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 26px; height: 3px; border-radius: 2px; background: #2F8CFF; box-shadow: 0 0 6px #2F8CFF"></span><b>EV</b>&nbsp;guadagnato</span><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 26px; height: 3px; border-radius: 2px; background: #E5533D"></span><b>AC</b>&nbsp;costo reale</span><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 26px; border-top: 2px dashed #141414"></span><b>BAC / EAC</b>&nbsp;budget e stima a finire</span></div>
