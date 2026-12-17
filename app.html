@@ -187,6 +187,8 @@ html:has(.ap-zoom:target),html:has(.ap-zoom.is-open){overflow:hidden}
 .ap-step{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
 .ap-gate{position:relative;z-index:1;width:20px;height:20px;margin-top:12px;transform:rotate(45deg);border:2px solid #141414;background:#FFFFFF;animation:ap-gate 8s linear infinite}
 .ap-step .pg-3d{border-radius:18px;padding:26px 20px;width:100%;box-sizing:border-box;animation:ap-card 8s linear infinite}
+.ap-step .pg-3d{flex:1;display:flex;flex-direction:column;align-items:center}
+.ap-step .pg-3d h3{min-height:2.5em;display:flex;align-items:center;justify-content:center}
 .ap-step:nth-child(2) .ap-gate,.ap-step:nth-child(2) .pg-3d{animation-delay:2s}
 .ap-step:nth-child(3) .ap-gate,.ap-step:nth-child(3) .pg-3d{animation-delay:4s}
 .ap-step:nth-child(4) .ap-gate,.ap-step:nth-child(4) .pg-3d{animation-delay:6s}
