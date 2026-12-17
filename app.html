@@ -189,6 +189,19 @@ html:has(.ap-zoom:target),html:has(.ap-zoom.is-open){overflow:hidden}
 .ap-step .pg-3d{border-radius:18px;padding:26px 20px;width:100%;box-sizing:border-box;animation:ap-card 8s linear infinite}
 .ap-step .pg-3d{flex:1;display:flex;flex-direction:column;align-items:center}
 .ap-step .pg-3d h3{min-height:2.5em;display:flex;align-items:center;justify-content:center}
+/* Schede allineate: stessa altezza per riga e titoli, testi ed elenchi sulla stessa linea */
+@supports (grid-template-rows:subgrid){
+[aria-labelledby="ap-ready"] article.pg-3d{display:grid !important;grid-row:span 5;grid-template-rows:subgrid;justify-items:center;align-content:start}
+[aria-labelledby="ap-ready"] article.pg-3d>h3{align-self:center}
+[aria-labelledby="ap-ready"] article.pg-3d>.ap-list{justify-self:stretch}
+[aria-labelledby="ap-soon"] article.pg-3d{display:grid !important;grid-row:span 3;grid-template-rows:subgrid}
+[aria-labelledby="ap-soon"] article.pg-3d>h3{align-self:center}
+[aria-labelledby="ap-pmp"] article.pg-3d{display:grid !important;grid-row:span 2;grid-template-rows:subgrid}
+[aria-labelledby="ap-obj"] .pg-kpi{display:grid;grid-row:span 2;grid-template-rows:subgrid;gap:10px}
+[aria-labelledby="ap-obj"] .pg-kpi>h3{align-self:center}
+[aria-labelledby="ap-obj"] .pg-kpi>p{margin:0 !important}
+}
+
 .ap-step:nth-child(2) .ap-gate,.ap-step:nth-child(2) .pg-3d{animation-delay:2s}
 .ap-step:nth-child(3) .ap-gate,.ap-step:nth-child(3) .pg-3d{animation-delay:4s}
 .ap-step:nth-child(4) .ap-gate,.ap-step:nth-child(4) .pg-3d{animation-delay:6s}
@@ -332,7 +345,7 @@ header .nv .nv-new{display:inline-flex;align-items:center;margin-left:2px;paddin
 
 <section class="pg-sec" aria-labelledby="ap-ready" style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 40px; box-sizing: border-box">
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: 48px"><p style="margin: 0 0 16px; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #2F8CFF">Già pronto</p><h2 style="margin: 0; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.06; font-weight: 100">Le funzioni <span style="font-weight: 700">già disponibili</span>.</h2></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px; align-items: start">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px; align-items: stretch">
 <article class="pg-3d" style="border-radius: 22px; padding: 34px 30px; display: flex; flex-direction: column; gap: 16px; text-align: center"><span class="ap-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span class="ap-chip" style="align-self: center">DISPONIBILE</span><h3 style="margin: 0; font-size: 22px; line-height: 1.2">Business case e simulatore di fattibilità</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4A4A; font-weight: 100">Costi, ricavi, margini, flusso di cassa e scenari dell'operazione in pochi minuti, con un report in PDF o Word pronto per soci e banche.</p><ul class="ap-list"><li>Finanziamento come stima media o mutuo erogato a stati di avanzamento</li><li>Simulatore offline in un solo file, anche senza internet, con il logo del cliente</li><li>Nuova costruzione, demolizione e ricostruzione, ristrutturazione con affitti in corso</li></ul></article>
 <article class="pg-3d" style="border-radius: 22px; padding: 34px 30px; display: flex; flex-direction: column; gap: 16px; text-align: center"><span class="ap-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2zM12 21V7"/><path d="M12 7H8a2.5 2.5 0 0 1 0-5c3 0 4 5 4 5zM12 7h4a2.5 2.5 0 0 0 0-5c-3 0-4 5-4 5z"/></svg></span><span class="ap-chip" style="align-self: center">DISPONIBILE</span><h3 style="margin: 0; font-size: 22px; line-height: 1.2">Incentivi e detrazioni</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4A4A; font-weight: 100">Le agevolazioni per chi compra (Sismabonus acquisti, case ristrutturate, box) sono un argomento di vendita e restano fuori dall'utile.</p><ul class="ap-list"><li>Contributi all'operazione nel risultato solo fino al livello di prudenza scelto</li><li>IVA prima casa ipotizzata alloggio per alloggio, confermata poi con ogni acquirente</li></ul></article>
 <article class="pg-3d" style="border-radius: 22px; padding: 34px 30px; display: flex; flex-direction: column; gap: 16px; text-align: center"><span class="ap-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><span class="ap-chip" style="align-self: center">DISPONIBILE</span><h3 style="margin: 0; font-size: 22px; line-height: 1.2">Archivio dell'operazione</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4A4A; font-weight: 100">Una struttura di cartelle ordinata, creata in automatico dove preferisci: OneDrive, Google Drive, il NAS dell'ufficio o una cartella del computer.</p><ul class="ap-list"><li>I documenti restano sempre tuoi</li><li>L'app non cancella mai un file</li></ul></article>
