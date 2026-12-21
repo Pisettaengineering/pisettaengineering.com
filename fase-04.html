@@ -262,6 +262,8 @@ div:has(> header)::before{content:"";position:fixed;left:50%;top:50%;width:min(7
 .fx-sec .fx-card:nth-child(3)>p:first-of-type,.fx-sec .fx-card:nth-child(3) .fx-media img{animation-delay:4s}
 .fx-sec .fx-card:nth-child(4)>p:first-of-type,.fx-sec .fx-card:nth-child(4) .fx-media img{animation-delay:6s}
 .fx-gal{display:none !important}
+/* Foto in arrivo: finché una scheda è senza foto, le schede della riga restano solo testo */
+.fx-sec:has(.fx-empty) .fx-card .fx-media{display:none !important}
 .fx-sec:has(ul){display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px !important;align-items:start}
 .fx-sec:has(ul) > div:first-child{grid-column:1 / span 2}
 .fx-sec:has(ul) > div:last-child{grid-column:4;text-align:right !important}
